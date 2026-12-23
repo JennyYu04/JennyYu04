@@ -16,6 +16,14 @@ I led the yield analysis for 134 scheduled FOMC meetings. Adding a measure of st
 
 I led the Agentic Backbone team for a financial research prototype. I worked on the demo and reviewed how the agent handled incomplete evidence, distinguished quarterly from annual figures, and linked numerical claims to SEC filings.
 
+### [When does a more detailed allocation rule pay off?](https://github.com/JennyYu04/career-writing-portfolio/blob/main/projects/multi-asset/README.md)
+
+I compared four- and eight-regime portfolios and built a simulated backtest to isolate the effect of turnover and trading costs.
+
+### [How did rural education subsidies affect attainment?](https://github.com/JennyYu04/career-writing-portfolio/blob/main/projects/education-did/README.md)
+
+I used province and birth-cohort differences in policy exposure to study educational attainment in China. A Python example shows how pre-existing trends can bias a policy estimate.
+
 ## Methods and tools
 
 - **Empirical finance** — event studies, factor models, time series and portfolio backtesting
